@@ -1,0 +1,19 @@
+
+# مكتبات Node.js
+node_modules/
+
+# ملفات البناء والتوزيع
+dist/
+
+# ملفات البيئة والأسرار
+.env
+.env.local
+.env.*.local
+
+# ملفات السجلات
+*.log
+npm-debug.log*
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
